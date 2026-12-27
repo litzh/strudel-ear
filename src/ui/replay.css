@@ -1,0 +1,34 @@
+.ear-replay {
+  min-width: 0;
+  display: grid;
+  gap: 14px;
+}
+.ear-replay-list {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.ear-replay-list button[aria-pressed='true'] {
+  background: #125f56;
+  color: white;
+}
+.ear-replay-list .ear-replay-export {
+  margin-left: auto;
+}
+.ear-replay pre {
+  margin: 0;
+  overflow: auto;
+  padding: 18px;
+  border-radius: 12px;
+  background: #172d2b;
+  color: #e0f2ec;
+  font:
+    14px/1.7 ui-monospace,
+    monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.ear-replay [role='alert'] {
+  color: #a43a1b;
+}

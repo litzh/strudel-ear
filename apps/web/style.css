@@ -1,0 +1,189 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, 'PingFang SC', sans-serif;
+  color: #1a312c;
+  background: #f4f5f0;
+  font-synthesis: none;
+  line-height: 1.55;
+}
+* {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2 {
+  margin: 0;
+}
+header {
+  background: #fffefa;
+  border-bottom: 1px solid #d9dfd8;
+}
+.app-bar,
+main {
+  margin: auto;
+  width: min(1240px, 94vw);
+}
+.app-bar,
+nav,
+.app-bar h1,
+.app-controls,
+.app-mode,
+.app-controls label,
+.app-import,
+nav button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.app-bar {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  min-height: 74px;
+  padding: 12px 0;
+}
+h1 {
+  font-size: 21px;
+  letter-spacing: -0.7px;
+  font-weight: 760;
+}
+h2 {
+  font-size: 19px;
+}
+.app-bar h1 span {
+  background: #11685d;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  width: 38px;
+  height: 38px;
+}
+main {
+  padding: 24px 0 45px;
+}
+button,
+select,
+input {
+  font: inherit;
+  color: inherit;
+}
+button,
+select,
+.app-import {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: default;
+}
+nav button,
+.app-controls button,
+.app-controls select,
+.app-import,
+.app-empty button {
+  color: inherit;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  padding: 9px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+nav button:hover,
+.app-controls button:hover,
+.app-import:hover {
+  background: #e8ede6;
+}
+nav [aria-current='page'] {
+  color: #076559;
+  background: #def0e9;
+}
+.app-controls {
+  font-size: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+  gap: 12px;
+}
+.app-controls label {
+  font-weight: 600;
+}
+.app-controls select,
+.app-import,
+.app-controls > button,
+.app-empty button {
+  background: #fffefa;
+  border-color: #d7ddd6;
+}
+.app-mode {
+  margin-left: auto;
+  gap: 0;
+  background: #e5e9e2;
+  padding: 3px;
+  border-radius: 11px;
+}
+.app-mode button {
+  padding: 6px 14px;
+}
+.app-mode button[aria-pressed='true'] {
+  color: white;
+  background: #11685d;
+}
+.app-mode button:disabled {
+  opacity: 0.45;
+}
+.app-import {
+  position: relative;
+}
+.app-import input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.app-import:focus-within {
+  outline: 2px solid #11685d;
+}
+.app-empty {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  min-height: 280px;
+  padding: 52px 20px;
+  border: 1px dashed #abbdb4;
+  border-radius: 18px;
+}
+[role='alert'] {
+  color: #9b381f;
+}
+@media (max-width: 760px) {
+  .app-bar {
+    justify-content: center;
+  }
+  nav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 2px;
+  }
+  nav button {
+    font-size: 13px;
+    flex-direction: column;
+    gap: 4px;
+    padding: 7px;
+    flex: 1;
+    white-space: nowrap;
+  }
+  .app-controls {
+    gap: 8px;
+  }
+  .app-controls select,
+  .app-import,
+  .app-controls > button {
+    padding: 8px;
+  }
+  .app-mode {
+    margin-left: 0;
+  }
+  main {
+    padding-top: 16px;
+  }
+}

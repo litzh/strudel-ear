@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "types": ["node", "vite/client"],
+    "noEmit": true
+  },
+  "include": [
+    "src/**/*",
+    "apps/web/**/*.ts",
+    "apps/web/**/*.tsx"
+  ],
+  "exclude": [
+    "node_modules",
+    "**/dist"
+  ]
+}
